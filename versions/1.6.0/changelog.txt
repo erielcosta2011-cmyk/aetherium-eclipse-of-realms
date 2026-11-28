@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.6.0
+
+### Atlante (Tridente Imponente & Alcance no Hit Normal)
+- **Tamanho visual do Tridente:** Tridente do Atlante agora e ~30%-42% maior na mao (1a e 3a pessoa) e ao ser lancado no ar.
+- **Alcance no hit normal (Attack Reach):** segurar um Tridente concede +0.50 blocos no Grau 0 ate +1.35 blocos de alcance no Grau 13 + Prestigio 5!

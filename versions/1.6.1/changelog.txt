@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.1
+
+### HUD & Barras de Habilidade
+- Alinhadas todas as barras de cooldown/recurso do Origins para cores tematicas de cada raca e bencao (azul para Agua/Atlante, laranja para Fogo/Blazeborn, amarelo para Raio, roxo para Alma/Phantom, verde para Natureza, vermelho para Guerra/Sangue, cinza para Colosso/Escudo).

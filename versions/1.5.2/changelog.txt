@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.5.2
+
+### Novidades
+- **Botao Atualizar Agora dentro do jogo:** adicionado o botao **Atualizar Agora** direto na tela de aviso do Modpack Update Checker! Basta clicar para baixar e aplicar a atualizacao do GitHub automaticamente (o jogo fecha, aplica e avisa quando estiver pronto).

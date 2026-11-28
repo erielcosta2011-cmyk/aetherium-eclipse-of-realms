@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.5.5
+
+### Atlante (Ajuste Fino PvP)
+- **Explosao 360 em area:** aplicado multiplicador de 0.70x contra jogadores proximos na explosao do Tridente.
+- **Sustain no impacto:** adicionada recarga interna de 2s na cura ao acertar Tridente tier 2-3 para evitar spam de cura a queima-roupa.

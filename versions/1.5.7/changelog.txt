@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.5.7
+
+### Equilibrio de Inicio de Jogo (Grau 0)
+- Nivelados os atributos iniciais (Grau 0) das racas aprovadas (Atlante, Blazeborn, Warden, Phantom e Colosso Shulk) para um comeco justo e progressivo sem disparidade no minuto 1.

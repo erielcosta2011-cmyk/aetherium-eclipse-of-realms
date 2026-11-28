@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.5.3
+
+### Seguranca & Integridade
+- Adicionada verificacao de autoria e integridade em runtime (AuthorIntegrityGuard) + remocao de simbolos de debug no bytecode + licenca All Rights Reserved.

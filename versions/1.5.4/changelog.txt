@@ -1,0 +1,7 @@
+## Aetherium: Eclipse of Realms v1.5.4
+
+### Atlante (Equilibrio AAA & Nado Submerso)
+- **Corrigido Nado Submerso:** o Atlante agora entra corretamente na pose de nado embaixo d'agua ao avancar/correr submerso ao inves de apenas andar no fundo.
+- **Equilibrio PvP do Tridente:** dano magico reduzido para 0.70x contra jogadores, teto de perfuracao de armadura ajustado para 4.5, e postura pesada (lentidao leve) ao carregar 50%+ de agua.
+- **Teleguiado e Escudo:** alcance do lock-on menor em terra seca (22-40b) vs agua/chuva (32-56b); escudo erguido bloqueia o Stun de Pressao e o puxao do Arpao Abissal.
+- **Dano vs Controle:** arremessar agachado (Arpao que puxa) aplica -25% no dano bonus de impacto.

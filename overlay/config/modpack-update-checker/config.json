@@ -1,0 +1,22 @@
+{
+    "schemaVersion":  9,
+    "currentVersion":  "1.5.1",
+    "modpackName":  "Aetherium: Eclipse of Realms",
+    "modpackAuthor":  "HDHERINGO",
+    "modpackReleaseType":  "stable",
+    "updateCheckerId":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/",
+    "advanced":  {
+                     "bccEnabled":  false,
+                     "expandButton":  false,
+                     "updateCheckerType":  3,
+                     "addButton":  true,
+                     "mainMenuCreditsIntegration":  false,
+                     "forceModpackCompatible":  true,
+                     "retroAllow":  true,
+                     "retroWarning":  false,
+                     "buttonXOffset":  0,
+                     "buttonYOffset":  0,
+                     "legacyInfoText":  false,
+                     "markdownRenderer":  "builtin:mpuc_lavendermd"
+                 }
+}

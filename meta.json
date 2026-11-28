@@ -1,0 +1,15 @@
+{
+    "schemaVersion":  1,
+    "requiresMpuc":  14,
+    "hotfixesFormat":  null,
+    "versions":  [
+                     {
+                         "id":  "1.5.0",
+                         "releasedAt":  1795802664065
+                     },
+                     {
+                         "id":  "1.5.1",
+                         "releasedAt":  1795889064065
+                     }
+                 ]
+}

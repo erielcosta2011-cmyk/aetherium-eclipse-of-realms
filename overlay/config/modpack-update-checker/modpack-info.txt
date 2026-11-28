@@ -1,0 +1,6 @@
+Aetherium: Eclipse of Realms (Edição do Servidor)
+
+Atualizações automáticas via GitHub:
+https://github.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms
+
+Para atualizar seu modpack sem precisar entrar no servidor, execute Atualizar_Aetherium.bat na pasta da instância!

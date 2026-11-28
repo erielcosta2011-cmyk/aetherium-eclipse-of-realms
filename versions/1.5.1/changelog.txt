@@ -1,0 +1,7 @@
+## Aetherium: Eclipse of Realms v1.5.1
+
+### Mudancas e Correcoes
+- **Atlante (Tridente):** Impulso no ar sincronizado com a velocidade do Tridente de Rebote; segurar **C** ou **Botao Direito** carrega o lancamento e aumenta a perfuracao/dano com agua imbuida.
+- **Colosso (Shulk / Devastador):** Corrigido e reequilibrado o dano do dash/investida e seu escalonamento.
+- **RPG Difficulty:** Ajustes de balanceamento e progressao de dificuldade.
+- **Atualizador Automatico via GitHub:** Verificador de atualizacoes no menu principal conectado ao GitHub + atualizador em 1 clique (Atualizar_Aetherium.bat).

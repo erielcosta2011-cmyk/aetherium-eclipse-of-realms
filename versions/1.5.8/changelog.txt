@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.5.8
+
+### Kits Iniciais Desgastados & Smart Loot por Raca/Classe
+- **Kits Iniciais Desgastados (47 kits):** armas, armaduras e ferramentas iniciais agora comecam com durabilidade gasta (~35% restantes), incentivando explorar, craftar e buscar upgrades reais.
+- **Smart Loot em todo o jogo:** baus de estruturas/dungeons (45% Normal / 65% Hard) e abates de Mobs (12%-22%) e Bosses (100%, 1-2 itens) agora tem chance real de dropar equipamentos, armaduras, cajados, adagas, tridentes e joias proprios da sua **Raca e Classe**, escalando com seu Grau (0-13)!

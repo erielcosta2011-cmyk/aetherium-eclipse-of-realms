@@ -1,0 +1,7 @@
+## Aetherium: Eclipse of Realms v1.5.6
+
+### Dificuldade Dinamica & Modo HARD Real
+- **Escalonamento por Grau e Prestigio:** Bosses (+179% HP, +108% Dano, +Velocidade, +Armadura e Anti-Stunlock) e Mobs Hostis (+89% HP, +60% Dano) agora acompanham a evolucao real das racas.
+- **Modo HARD realmente HARD:** Mobs recebem +65% HP, +55% Dano, +15% Velocidade, +4 Armadura (e 15% de chance de nascer como Elite com Forca/Velocidade/Resistencia); Bosses recebem +120% HP, +80% Dano, +20% Velocidade e +8 Armadura.
+- **Niveis sincronizados no Nameplate:** Mobs e Bosses exibem niveis proporcionais a sua forca real (sem Zumbi Lv. 8 com 300 de vida!).
+- **RPG Difficulty:** Tetos ampliados (HP 5.0x, Dano 5.2x, Boss 10.0x, Multiplayer Boss 1.25x, XP 6.5x).

@@ -1,0 +1,6 @@
+## Aetherium: Eclipse of Realms v1.5.9
+
+### Atlante (Progressao AAA do Grau 0 ao 13)
+- **Teto de Carga do Tridente [G]:** no Grau 0 o Tridente armazena ate 45% de agua (Estagio 1-2), subindo gradualmente ate 90% no Grau 13 e 100% no Prestigio 5.
+- **Correnteza [C] equilibrada no inicio:** velocidade inicial reduzida (0.78 base -> 1.75 no Grau 13) e dano bonus do Torpedo escalando de 2.5-7 no Grau 0 ate ~19 no max_all.
+- **Lancamento do Tridente:** velocidade minima escala de 1.45 no Grau 0 ate 2.45 no max_all.

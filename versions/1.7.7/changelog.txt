@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.7.7
+
+### Samurai do Vazio (Lamina 3D Brilhante sem Rastro Sujo)
+- **Renderizador 3D proprio (VoidSlashRenderer):** o corte [G] agora renderiza uma lamina 3D grossa, brilhante e translucida em meia-lua crescente (roxo + fio branco) que apaga completamente os frames anteriores sem deixar rastro parado, crescendo em leque ate ~14.4 blocos de largura!

@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.8.2
+
+### Samurai do Vazio (Passo [C] Curto vs Segurar [C] Longo)
+- **Toque rapido [C] mais curto:** dash tatico curto (0.62 -> 1.15) mesmo nos graus altos.
+- **Segurar [C] (igual Atlante):** concentra parado com lentidao e zoom de camera para disparar o Golpe da Fenda longo (ate ~2.45 de velocidade no max_all)!

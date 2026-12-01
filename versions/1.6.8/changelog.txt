@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.6.8
+
+### Atlante (Chamado do Oceano x Tumulo + Dash sem Tridente)
+- **Integracao com Tumulo (YIGD):** ao morrer fora de PvP, o Chamado do Oceano resgata o Tridente antes de ir para o tumulo (sem duplicar) e entrega direto para voce assim que molhar os pes na agua com 50+ Umidade!
+- **Dash sem Tridente mais forte:** propulsao da correntezinha sem Tridente aumentada de 0.70x para 0.85x.

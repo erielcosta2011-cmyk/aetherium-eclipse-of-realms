@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.7.4
+
+### Samurai do Vazio (Onda de Corte [G] estilo One Piece)
+- **Corte Dimensional [G] refeito:** em vez de linha reta instantanea, agora dispara uma **onda crescente de corte** que viaja pelo ar e **vai aumentando de largura e alcance** conforme avanca e conforme voce segura o [G] (ate ~5.4 blocos de largura e ~25 blocos de distancia no max_all)!

@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.9
+
+### Atlante (Correnteza Turbinada Dentro do Mar)
+- **Buff forte dentro d'agua:** propulsao inicial na agua aumentada para 1.45x + empuxo continuo extra por tick (1.55x) para vencer o arrasto da agua e transformar o Atlante em um torpedo real dentro do mar!

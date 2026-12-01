@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.7.5
+
+### Samurai do Vazio (Corte Gigante 45 Graus & Mais Agilidade)
+- **Onda de Corte [G] limpa e gigante:** removidas as particulas brancas paradas no ar; o corte agora desenha uma meia-lua real que abre ate **45 graus** e cresce ate **~11 blocos de largura** e **37 blocos de distancia** no max_all, viajando muito mais rapido (ate 3.5 blocos/tick)!
+- **Mais velocidade geral:** Samurai do Vazio ganha ate **+28% de velocidade de movimento** no max_all, dash [C] bem mais veloz e carregamento do [G] mais rapido (~1s).

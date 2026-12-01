@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.3
+
+### Atlante (Correnteza [C] sem Tridente)
+- **Correnteza [C] liberada sem Tridente na mao:** caso o Atlante esteja sem Tridente (ex: voltando apos morrer), o [C] agora funciona como dash simples com **0.70x de propulsao** e **0.45x de dano** (sem Torpedo/Hold C). Com Tridente na mao, mantem 100% da forca e Torpedo!

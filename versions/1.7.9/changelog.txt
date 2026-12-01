@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.7.9
+
+### Samurai do Vazio (Feixe Epico + Animacao de Hit no [G])
+- **Animacao de golpe real ao soltar [G]:** o personagem executa o movimento de corte com a espada/katana na mao sem aplicar hit fisico extra (apenas o dano do feixe).
+- **Feixe 3D mais epico:** pontas afiadas em meia-lua, nucleo branco incandescente, aura violeta/magenta mais grossa, volume vertical 3D e onda secundaria cruzada quando carregado em 50%+!

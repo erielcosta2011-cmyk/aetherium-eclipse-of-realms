@@ -1,0 +1,8 @@
+## Aetherium: Eclipse of Realms v1.7.2
+
+### Samurai do Vazio (Rework AAA + 3a Tecla)
+- **Alcance da Lamina:** segurar Espadas ou Katanas concede +0.35 (Grau 0) ate +0.95 blocos (max_all) de alcance no ataque.
+- **[G] Postura Iaido (Segurar):** concentra energia dimensional (teto 45% no Grau 0 -> 100% no max_all) e dispara um Corte Dimensional em linha reta (7 a 19b); com 50%+, deixa Marca da Fenda que detona apos 2.5s.
+- **[C] Passo do Vazio (3a Tecla, 2-3 cargas):** toque rapido para dash dimensional na direcao 3D da mira (0.75x sem espada), ou segure C para Golpe da Fenda cortando inimigos no caminho.
+- **[X] Juizo do Vazio:** cria cupula dimensional com 3 a 6 cortes em area e +35% de dano de execucao em alvos abaixo de 30% HP.
+- **Equilibrio Grau 0:** atributos base nivelados (+15% Espada, +15% Arcano, +12% Penetracao, +8% Vel. Ataque) e HUD proprio.

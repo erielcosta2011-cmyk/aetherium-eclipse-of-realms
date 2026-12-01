@@ -1,19 +1,19 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.7.1",
-    "updatedAt":  "2026-12-01T18:56:33.5871830+00:00",
+    "version":  "1.7.2",
+    "updatedAt":  "2026-12-01T19:28:47.2055511+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
-                      "sha256":  "4cec57102e5c7ddcaa8ff1fdfdeeb44c6a69b573dee10eb6ac4b895ed401e11f",
-                      "size":  194342
+                      "sha256":  "a8560bc684010f5d5f257ffa8f98092f397ef0e731688627bf1349e7d4dd0a7a",
+                      "size":  207741
                   },
                   {
                       "path":  "config/paxi/datapacks/aetherium_divine_blessings.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/datapacks/aetherium_divine_blessings.zip",
-                      "sha256":  "a215b53a39912d6d7f7a66666b50281ca2d1f3e08fa59df29d360e5db267c67a",
-                      "size":  3157765
+                      "sha256":  "9d90bcc0f5e6fadab217cdbdcf75ad0e07eff0c2e4470f2859116410dedc03de",
+                      "size":  3157948
                   },
                   {
                       "path":  "config/paxi/resourcepacks/aetherium_divine_blessings_rp.zip",
@@ -30,7 +30,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "2aa1c98adcd4b235e4970da09b20274a405913bf9af88a19d5732554b9c32619",
+                      "sha256":  "c00e278ea7ac44cc8342d6b723be2bfe0b3d9c2f754de4ba89a0cc19c6859d34",
                       "size":  932
                   },
                   {

@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.6
+
+### Atlante (Segurar [C] sem Tridente)
+- **Concentracao ao segurar [C] sem Tridente:** agora segurar [C] tambem concentra e fortalece a correntezinha usando a propria Umidade (com zoom e particulas), mantendo 0.70x propulsao e 0.45x dano ate pegar o Tridente!

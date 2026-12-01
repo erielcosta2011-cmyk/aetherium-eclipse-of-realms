@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.2
+
+### Atlante (Slot Reservado para o Tridente)
+- **Slot reservado ao lancar o Tridente:** enquanto o Tridente do Atlante estiver voando, o slot de onde ele saiu fica reservado para nenhum item do chao ocupar o lugar dele. Na volta com Lealdade, ele retorna direto para o mesmo slot!

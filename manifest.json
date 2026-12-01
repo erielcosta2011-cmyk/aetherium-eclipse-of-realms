@@ -1,13 +1,13 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.7.0",
-    "updatedAt":  "2026-12-01T18:50:33.9570430+00:00",
+    "version":  "1.7.1",
+    "updatedAt":  "2026-12-01T18:56:33.5871830+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
-                      "sha256":  "f300e79a42b11dd0af266e5288fc924ef6649efe853783d5915eb1dbb0f71a98",
-                      "size":  194287
+                      "sha256":  "4cec57102e5c7ddcaa8ff1fdfdeeb44c6a69b573dee10eb6ac4b895ed401e11f",
+                      "size":  194342
                   },
                   {
                       "path":  "config/paxi/datapacks/aetherium_divine_blessings.zip",
@@ -30,7 +30,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "234bd4c9b7b8a323e4712da0dcf92ad23b077975d49c51dfcb33ae6161344cc7",
+                      "sha256":  "2aa1c98adcd4b235e4970da09b20274a405913bf9af88a19d5732554b9c32619",
                       "size":  932
                   },
                   {

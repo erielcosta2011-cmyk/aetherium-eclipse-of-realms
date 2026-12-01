@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.7.1
+
+### Escalonamento Pesado de Mobs & Bosses
+- **Bosses / Mini-Bosses:** escalonamento por Grau/Prestigio elevado para ate **+350% HP**, **+240% Dano**, **+30% Velocidade**, **+16 Armadura** e **+65% Res. Knockback** (alem de **+180% HP / +120% Dano / +25% Velocidade / +10 Armadura** no Modo Hard).
+- **Mobs Hostis Comuns:** escalonamento elevado para ate **+200% HP**, **+160% Dano**, **+22% Velocidade** e **+8 Armadura** (alem de **+90% HP / +80% Dano** no Modo Hard e **Elites** ainda mais perigosos).

@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.6.7
+
+### Atlante (Direcao e Duracao da Correnteza [C])
+- **Direcao 3D fiel a mira:** ao olhar para cima e usar [C], o impulso agora tira o pe do chao e lanca na direcao exata para onde voce aponta.
+- **Animacao e particulas sincronizadas:** ajustada a duracao do giro e encerramento das particulas assim que o impulso termina, sem sobrar rastro parado depois do dash.

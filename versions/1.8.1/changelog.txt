@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.8.1
+
+### Samurai do Vazio (Postura Iaido [G] Real)
+- **Lentidao efetiva na postura [G]:** reforcada a reducao de movimento no cliente e servidor (Slowness II/III/IV + bloqueio de Sprint em 50%+ + reducao de impulso ate 0.15x em 80%+), deixando o Samurai realmente vulneravel enquanto concentra o corte maximo!

@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.4
+
+### Atlante (Correnteza [C] na Agua/Chuva sem Tridente)
+- **Sem Tridente na mao:** [C] funciona **apenas na agua ou na chuva** como dash simples mais fraco (0.70x propulsao e 0.45x dano). No seco ou para atingir o auge (100% forca + Torpedo), exige o Tridente na mao!

@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.7.0
+
+### Correcao Critica de Respawn (Todas as 30 Racas)
+- **Idade, Grau, Prestigio e Tamanho preservados ao morrer:** corrigido o bug em que morrer (inclusive apos usar max_all) fazia a idade/Grau e a escala fisica voltarem a 0 no respawn.

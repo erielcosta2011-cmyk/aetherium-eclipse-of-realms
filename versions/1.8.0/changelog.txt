@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.8.0
+
+### Samurai do Vazio (Feixe de Energia Aditivo em Meia-Lua)
+- **Visual corrigido (sem parecer prancha solida):** o feixe [G] agora usa blending aditivo (brilho de energia pura), curvatura acentuada de meia-lua e degradê suave ate transparencia zero na cauda!

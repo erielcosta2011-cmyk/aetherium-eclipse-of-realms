@@ -1,0 +1,6 @@
+## Aetherium: Eclipse of Realms v1.7.3
+
+### Samurai do Vazio (Visual & VFX AAA)
+- **Aura Dimensional & Faiscas na Lamina:** runas/particulas do Vazio orbitam o Samurai ao segurar Espada/Katana e intensificam durante a Postura Iaido [G].
+- **Zoom Cinematografico (FOV):** camera foca suavemente ao concentrar [G] (Iaido) ou segurar [C] (Golpe da Fenda).
+- **VFX Aprimorados:** arco de corte em leque no [G], pos-imagem dimensional no [C] e cortes cruzados girando dentro da cupula do [X].

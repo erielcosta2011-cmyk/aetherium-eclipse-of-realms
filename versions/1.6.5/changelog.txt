@@ -1,0 +1,4 @@
+## Aetherium: Eclipse of Realms v1.6.5
+
+### Atlante (Correntezinha sem Tridente no Seco e na Agua)
+- **Correntezinha [C] sem Tridente:** agora funciona tambem no seco usando 15 da propria Umidade (e gratis na agua/chuva), sempre mais fraca (0.70x propulsao e 0.45x dano, sem Torpedo). Segure o Tridente para atingir o auge!

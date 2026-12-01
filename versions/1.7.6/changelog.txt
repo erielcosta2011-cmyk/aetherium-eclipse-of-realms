@@ -1,0 +1,5 @@
+## Aetherium: Eclipse of Realms v1.7.6
+
+### Samurai do Vazio (Leque Real [G] + Anti-Spam)
+- **Corte em Cone/Leque Real:** a onda do [G] agora nasce estreita na lamina (0.6b) e abre em leque angular ate +-45 graus chegando a ~14.4 blocos de largura no max_all, usando END_ROD + REVERSE_PORTAL + DRAGON_BREATH viajando junto com o corte (sem sweep_attack).
+- **Anti-Spam do [G]:** adicionada recarga real proporcional a carga (2.5s no toque rapido ate 6.0s na carga maxima, reduzida por Grau/Prestigio) com indicador G:OK no HUD.

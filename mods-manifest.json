@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.7",
-    "generatedAt":  "2026-12-02T21:39:04.9006462+00:00",
+    "version":  "1.8.3",
+    "generatedAt":  "2026-12-02T22:18:52.1347800Z",
     "files":  [
                   {
                       "path":  "mods/[fabric]ctov-3.4.14.jar",
@@ -117,6 +117,13 @@
                       "source":  "modrinth"
                   },
                   {
+                      "path":  "mods/auditory-0.0.6-1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/UafsfA4K/versions/BdKxBtb6/auditory-0.0.6-1.20.1.jar",
+                      "sha256":  "9aaffb67cf7b99d14368292461edbe42d0fb8ea65c1019e31549f0402bdab881",
+                      "size":  1862890,
+                      "source":  "modrinth"
+                  },
+                  {
                       "path":  "mods/automodpack-mc1.20.1-fabric-4.0.7.jar",
                       "url":  "https://cdn.modrinth.com/data/k68glP2e/versions/d60IlifN/automodpack-mc1.20.1-fabric-4.0.7.jar",
                       "sha256":  "7d030eac54cb8e8b4f43baa43ef96b03ed4108b8ee5a2af688b0ae60ec1b004e",
@@ -191,6 +198,13 @@
                       "url":  "https://cdn.modrinth.com/data/gc8OEnCC/versions/CUsOiyHa/better-end-4.0.14.jar",
                       "sha256":  "f49680e613e2346a49bf6e72828b4d05fee787e9cc24081df74c80dcda34035a",
                       "size":  92613742,
+                      "source":  "modrinth"
+                  },
+                  {
+                      "path":  "mods/BetterGrassify-1.4.4+fabric.1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/m5T5xmUy/versions/GVS6ujFJ/BetterGrassify-1.4.4%2Bfabric.1.20.1.jar",
+                      "sha256":  "449aa67a43743b7f99d84eb4d70890165cee4dfd224d0b810147226761694b6b",
+                      "size":  152476,
                       "source":  "modrinth"
                   },
                   {
@@ -523,6 +537,13 @@
                       "source":  "modrinth"
                   },
                   {
+                      "path":  "mods/extrasounds-1.5.6+1.20.1-fabric.jar",
+                      "url":  "https://cdn.modrinth.com/data/jv7tzVE4/versions/v36cDnbH/extrasounds-1.5.6%2B1.20.1-fabric.jar",
+                      "sha256":  "fcf950ed1a496564f06ac13c0b777b47f94f3fcc1c6406abeb7392c9b874515a",
+                      "size":  376762,
+                      "source":  "modrinth"
+                  },
+                  {
                       "path":  "mods/fabric-api-0.92.12+1.20.1.jar",
                       "url":  "https://cdn.modrinth.com/data/P7dR8mSH/versions/rvI2dfzR/fabric-api-0.92.12%2B1.20.1.jar",
                       "sha256":  "4197ff4fbdac13cffccd267c1bc59e9fbabb2b5683a9d5f8023f4b5ea16a1c1e",
@@ -751,6 +772,13 @@
                       "url":  "https://cdn.modrinth.com/data/fQEb0iXm/versions/jiDwS0W1/krypton-0.2.3.jar",
                       "sha256":  "69ad1810206ce12181b1b083640f044e7e250781c36c96c655eac36209057698",
                       "size":  185895,
+                      "source":  "modrinth"
+                  },
+                  {
+                      "path":  "mods/lambdynamiclights-4.4.0+1.20.1.jar",
+                      "url":  "https://cdn.modrinth.com/data/yBW8D80W/versions/AQfTnYyJ/lambdynamiclights-4.4.0%2B1.20.1.jar",
+                      "sha256":  "074d6c79e002790b696ebcfdd4ff2a2d57ec55228f93b47e952eeebd5baf5301",
+                      "size":  1114373,
                       "source":  "modrinth"
                   },
                   {
@@ -1201,6 +1229,13 @@
                       "url":  "https://cdn.modrinth.com/data/tagwiZkJ/versions/YGcahGOD/polymorph-fabric-0.49.11%2B1.20.1.jar",
                       "sha256":  "cab87713289cb6570a0537726d67a7e343543f25e288e53d76c3b67c7202f8ce",
                       "size":  683213,
+                      "source":  "modrinth"
+                  },
+                  {
+                      "path":  "mods/polytone-1.20-3.5.26-fabric.jar",
+                      "url":  "https://cdn.modrinth.com/data/3qAYkBMB/versions/vDB2gv9o/polytone-1.20-3.5.26-fabric.jar",
+                      "sha256":  "d10d278b17de9f1ee9e3e4dee6f1bd9af353ac5467e2a7eff32f131b850eaad8",
+                      "size":  963630,
                       "source":  "modrinth"
                   },
                   {

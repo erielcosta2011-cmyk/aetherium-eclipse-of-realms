@@ -1,0 +1,4 @@
+v1.8.4 - Monarca de Gelo: Dupla Artica, Economia Termica e Calibragem de Shaders/Atmosfera
+- Cavaleiro Glaciar: tanque fisico em raio fixo (15-18m), Body Block corporal (55-76% mitigacao), vulnerabilidade real a fogo (1.50x->1.30x) sem derretimento climatico passivo.
+- Espirito de Gelo: magia criogenica completa (Muralha + Teto, Lancas, Prisao Celeste, Chuva de Cristais, Pulso), Energia 0..100 alimentada pelo Rei e Aura Retratil (2.8-4.6m -> 1.2m).
+- Audio puramente cristalino/gelido com canais separados, correcoes de PvP Dupla vs Dupla / Times e shaders/waving para arvores e gramas de biomas de mods.

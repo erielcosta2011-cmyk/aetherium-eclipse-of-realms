@@ -1,0 +1,63 @@
+{
+    "dependencies": [
+        "101_ice_king_tundra"
+    ],
+    "tasks": {
+        "t_warden": {
+            "type": "heracles:kill_entity",
+            "entity": {
+                "type": "minecraft:wither"
+            },
+            "amount": 1,
+            "title": "Derrotar o Wither com o Frio Absoluto"
+        }
+    },
+    "rewards": {
+        "r_xp": {
+            "type": "heracles:xp",
+            "xptype": "LEVEL",
+            "amount": 12
+        },
+        "r_heart": {
+            "type": "heracles:item",
+            "stack": {
+                "id": "minecraft:heart_of_the_sea",
+                "count": 1
+            }
+        }
+    },
+    "display": {
+        "icon": {
+            "item": {
+                "id": "minecraft:heart_of_the_sea",
+                "count": 1
+            },
+            "type": "heracles:item"
+        },
+        "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+        "title": "Inverno Eterno IV: Imperador Ártico",
+        "subtitle": {
+            "text": "Alcance o ápice do Zero Absoluto"
+        },
+        "groups": {
+            "III. Lâminas, Magia & Reforja": {
+                "position": [
+                    325,
+                    -255
+                ]
+            }
+        },
+        "description": [
+            "<h2>Era Glacial & Zero Absoluto</h2>",
+            "No ápice do **Imperador Ártico Ancião** (Grau `13`), sua **Coroa & Obeliscos 3D**, **Espinhos impalantes de `22m`**, **Surfe em pontes firmes 3×3** e a **Dupla Ártica (Cavaleiro Glaciar com corpo protetor `76%` em raio `18m` + Espírito de Gelo com Aura de `4.6m` / `75 HP` e Muralha Arcana)** transformam qualquer arena em geleira eterna!"
+        ]
+    },
+    "settings": {
+        "showDependencyArrow": true,
+        "repeatable": false,
+        "autoClaimRewards": false,
+        "individual_progress": false,
+        "hidden": "LOCKED",
+        "unlockNotification": false
+    }
+}

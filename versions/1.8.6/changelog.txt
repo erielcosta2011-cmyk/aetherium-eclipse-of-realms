@@ -1,0 +1,4 @@
+v1.8.6 - Pacote Completo de Audio AAA (ExtraSounds, Auditory, Enhanced Audio) & Quests Heracles
+- Adicionados ExtraSounds Next (UI/inventario tatil) e Auditory Continued (impactos e blocos ricos).
+- Adicionados Enhanced Audio r7 + Enhanced Audio Ambience r2 no Paxi para substituir os sons antigos do Minecraft.
+- Calibragem quente/macia de Sound Physics Remastered + Presence Footsteps + quests Heracles 101/102 no overlay do updater.

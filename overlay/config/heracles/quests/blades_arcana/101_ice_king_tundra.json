@@ -1,0 +1,64 @@
+{
+    "dependencies": [
+        "100_ice_king_lances"
+    ],
+    "tasks": {
+        "t_blaze": {
+            "type": "heracles:kill_entity",
+            "entity": {
+                "type": "minecraft:blaze"
+            },
+            "amount": 10,
+            "title": "Sobrepor o frio ao calor: abater 10 Blazes"
+        }
+    },
+    "rewards": {
+        "r_xp": {
+            "type": "heracles:xp",
+            "xptype": "LEVEL",
+            "amount": 8
+        },
+        "r_ice": {
+            "type": "heracles:item",
+            "stack": {
+                "id": "minecraft:blue_ice",
+                "count": 8
+            }
+        }
+    },
+    "display": {
+        "icon": {
+            "item": {
+                "id": "minecraft:packed_ice",
+                "count": 1
+            },
+            "type": "heracles:item"
+        },
+        "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+        "title": "Inverno Eterno III: Trono & Bastilha",
+        "subtitle": {
+            "text": "Fincar o Trono de Nevasca [X] para resistir ao calor"
+        },
+        "groups": {
+            "III. Lâminas, Magia & Reforja": {
+                "position": [
+                    210,
+                    -255
+                ]
+            }
+        },
+        "description": [
+            "<h2>Trono de Nevasca & A Dupla Ártica [Toggle X]</h2>",
+            "Ativar **`[X]`** (requer `-30°C+` e `30%+` Geada) invoca a dupla com dreno térmico passivo (`0.40×` no frio, até `1.70×` no calor extremo; Recall Tático abaixo de `15%`): o **Cavaleiro Glaciar** (tanque físico em raio `15–18m`, bloqueio corporal `55–76%`, Afastamento Pesado, Rocha Glaciar e vulnerável a fogo `1.50×→1.30×`) e o **Espírito de Gelo** (mago criogênico com **Energia de Geada `0..100`** alimentada pelo Rei, **Aura Retrátil `2.8–4.6m` (`24–75 HP`)**, **Muralha + Teto**, Lanças, Prisão Celeste, Pulso e Chuva de Cristais)! **`Agachar + [X]`** ativa a **Última Barreira (`4s`)**.",
+            "<hint color=\"aqua\" icon=\"minecraft:blue_ice\" title=\"Bastilha Glacial (<25% HP):\"><p>Ao cair abaixo de 25% de vida, explode uma Nova Congelante (4.5m) que empurra e congela atacantes, concede Absorção e impede hit-kill!</p></hint>"
+        ]
+    },
+    "settings": {
+        "showDependencyArrow": true,
+        "repeatable": false,
+        "autoClaimRewards": false,
+        "individual_progress": false,
+        "hidden": "LOCKED",
+        "unlockNotification": false
+    }
+}

@@ -1,13 +1,25 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.5",
-    "updatedAt":  "2026-12-02T17:36:12.6795440+00:00",
+    "version":  "1.8.6",
+    "updatedAt":  "2026-12-02T18:18:44.2496344+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
                       "sha256":  "a7112ec5c94699b12766b4ec1a979a23289cf741ab09bf153278c0f551e7a0e0",
                       "size":  320267
+                  },
+                  {
+                      "path":  "mods/extrasounds-1.5.6+1.20.1-fabric.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/extrasounds-1.5.6%2B1.20.1-fabric.jar",
+                      "sha256":  "fcf950ed1a496564f06ac13c0b777b47f94f3fcc1c6406abeb7392c9b874515a",
+                      "size":  376762
+                  },
+                  {
+                      "path":  "mods/auditory-0.0.6-1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/auditory-0.0.6-1.20.1.jar",
+                      "sha256":  "9aaffb67cf7b99d14368292461edbe42d0fb8ea65c1019e31549f0402bdab881",
+                      "size":  1862890
                   },
                   {
                       "path":  "config/paxi/datapacks/aetherium_divine_blessings.zip",
@@ -22,6 +34,42 @@
                       "size":  102604
                   },
                   {
+                      "path":  "config/paxi/resourcepacks/Enhanced Audio r7.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Enhanced%20Audio%20r7.zip",
+                      "sha256":  "77baaeb8469acf33c6f852aa70336d09cda781322dd32cb599eb6089ab4f323c",
+                      "size":  18977120
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Enhanced Audio Ambience r2.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Enhanced%20Audio%20Ambience%20r2.zip",
+                      "sha256":  "1d4c836e83a30340edb20100e76a7d18e4ea88ad98914d5d0944c9cda4289309",
+                      "size":  10791718
+                  },
+                  {
+                      "path":  "config/sound_physics_remastered/soundphysics.properties",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/sound_physics_remastered/soundphysics.properties",
+                      "sha256":  "2afddda2878948d0f914b77020b093a8c6c7ec0d841ec89cc73d79f2429c05fa",
+                      "size":  5107
+                  },
+                  {
+                      "path":  "config/presencefootsteps/userconfig.json",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/presencefootsteps/userconfig.json",
+                      "sha256":  "ca072325f17d893e697a7ee8953c305009424e32d58062b890f2631130967d12",
+                      "size":  427
+                  },
+                  {
+                      "path":  "config/heracles/quests/blades_arcana/101_ice_king_tundra.json",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/heracles/quests/blades_arcana/101_ice_king_tundra.json",
+                      "sha256":  "a871dedb8e51b5f481ad03daf5884c7a2044be43855a380ffe37988c60838bfd",
+                      "size":  2506
+                  },
+                  {
+                      "path":  "config/heracles/quests/blades_arcana/102_ice_king_emperor.json",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/heracles/quests/blades_arcana/102_ice_king_emperor.json",
+                      "sha256":  "83817935f15103b55b96d270dacd96b1d2771c5fe90d4b435c7a44c18838d339",
+                      "size":  1955
+                  },
+                  {
                       "path":  "config/rpgdifficulty.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/rpgdifficulty.json",
                       "sha256":  "dedb67f107133172992c1ae8ff79f70f5564922c006b0827ec8ae9f9264840b4",
@@ -30,7 +78,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "12fe99b421a13c5a9cfb9883d5cbbcb4b2e838816aca177da1e68237603a9b94",
+                      "sha256":  "a5c8bf112bb3ec9a070e5464b592951eee7526e7bbdb3f2ece76287378c4792e",
                       "size":  932
                   },
                   {

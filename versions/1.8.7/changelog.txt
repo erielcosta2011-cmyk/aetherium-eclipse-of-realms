@@ -1,0 +1,5 @@
+v1.8.7 - Visual Vanilla+ & Iluminacao Quente Dinamica
+- Adicionados LambDynamicLights 4.4.0 (luz dinamica em tempo real) e Polytone 3.5.26.
+- Adicionado pack Paxi aetherium_warm_lightmap_rp.zip (luz de fogo/tocha/lava/dinamica em ambar-laranja quente em vez de branco no Vanilla).
+- Adicionados BetterGrassify 1.4.4 e Motschen's Better Leaves 9.6 para grama conectada e folhas 3D fofas.
+- Adicionado shader leve Sildur's Enhanced Default v1.20 Fancy como opcao Vanilla+ com vento em folhas/grama e luz RGB.

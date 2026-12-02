@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.6",
-    "updatedAt":  "2026-12-02T18:18:44.2496344+00:00",
+    "version":  "1.8.7",
+    "updatedAt":  "2026-12-02T21:39:04.8777208+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
@@ -22,6 +22,24 @@
                       "size":  1862890
                   },
                   {
+                      "path":  "mods/lambdynamiclights-4.4.0+1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/lambdynamiclights-4.4.0%2B1.20.1.jar",
+                      "sha256":  "074d6c79e002790b696ebcfdd4ff2a2d57ec55228f93b47e952eeebd5baf5301",
+                      "size":  1114373
+                  },
+                  {
+                      "path":  "mods/BetterGrassify-1.4.4+fabric.1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/BetterGrassify-1.4.4%2Bfabric.1.20.1.jar",
+                      "sha256":  "449aa67a43743b7f99d84eb4d70890165cee4dfd224d0b810147226761694b6b",
+                      "size":  152476
+                  },
+                  {
+                      "path":  "mods/polytone-1.20-3.5.26-fabric.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/polytone-1.20-3.5.26-fabric.jar",
+                      "sha256":  "d10d278b17de9f1ee9e3e4dee6f1bd9af353ac5467e2a7eff32f131b850eaad8",
+                      "size":  963630
+                  },
+                  {
                       "path":  "config/paxi/datapacks/aetherium_divine_blessings.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/datapacks/aetherium_divine_blessings.zip",
                       "sha256":  "fb684d72b189980d2dfc8201a6a71ce1b670776600f3f5359d486cc9e6d28493",
@@ -34,6 +52,18 @@
                       "size":  102604
                   },
                   {
+                      "path":  "config/paxi/resourcepacks/aetherium_warm_lightmap_rp.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/aetherium_warm_lightmap_rp.zip",
+                      "sha256":  "2c0f57153ac8cad495ef634f5ea5fbf54b8c5dc6e658a6f90fa5ac7d637827db",
+                      "size":  2359
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Better-Leaves-9.6.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Better-Leaves-9.6.zip",
+                      "sha256":  "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90",
+                      "size":  1977146
+                  },
+                  {
                       "path":  "config/paxi/resourcepacks/Enhanced Audio r7.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Enhanced%20Audio%20r7.zip",
                       "sha256":  "77baaeb8469acf33c6f852aa70336d09cda781322dd32cb599eb6089ab4f323c",
@@ -44,6 +74,12 @@
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Enhanced%20Audio%20Ambience%20r2.zip",
                       "sha256":  "1d4c836e83a30340edb20100e76a7d18e4ea88ad98914d5d0944c9cda4289309",
                       "size":  10791718
+                  },
+                  {
+                      "path":  "shaderpacks/Sildur\u0027s Enhanced Default v1.20 Fancy.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/shaderpacks/Sildur\u0027s%20Enhanced%20Default%20v1.20%20Fancy.zip",
+                      "sha256":  "b30353b5dd831cb5ab060ee96e1ac762c571bb4de5d729d329463dff0f2f1235",
+                      "size":  54991
                   },
                   {
                       "path":  "config/sound_physics_remastered/soundphysics.properties",
@@ -78,7 +114,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "a5c8bf112bb3ec9a070e5464b592951eee7526e7bbdb3f2ece76287378c4792e",
+                      "sha256":  "c8af8e3fd6ab08235e5a42cff9c9118d13742a622ed7039f8b1f7210fec4ac49",
                       "size":  932
                   },
                   {

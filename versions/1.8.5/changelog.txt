@@ -1,0 +1,4 @@
+v1.8.5 - Triangulo Elemental, HUD do Espirito/Aura e Acustica Espacial 3D
+- Monarca de Gelo: HUD compacto exibindo Energia do Espirito (0..100 / Exausto) e Aura Retratil (XX% / Quebrada), sinergia natural de [G] com o Espirito e fechamento PvP em Ruptura 95+ / Bastilha Glacial.
+- Triangulo Elemental: golpes do Atlante drenam -8.0 Calor do Blaze Born com vapor e som; dano de gelo no Atlante causa +25% de dano extra e drena -6.0 Hidratacao.
+- Calibragem Acustica 3D (Sound Physics Remastered + Presence Footsteps): 24 raios, 4 quiques, 8 raios de oclusao, sons ambientes e fontes em movimento ativados para maior profundidade e posicional em fones HRTF.

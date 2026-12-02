@@ -1,24 +1,24 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.4",
-    "updatedAt":  "2026-12-02T17:13:36.6178883+00:00",
+    "version":  "1.8.5",
+    "updatedAt":  "2026-12-02T17:36:12.6795440+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
-                      "sha256":  "1aff502ea28253270de6bdc7a4a9165a94ea5fddc28ca42075b3fa95cebc1b90",
-                      "size":  319309
+                      "sha256":  "a7112ec5c94699b12766b4ec1a979a23289cf741ab09bf153278c0f551e7a0e0",
+                      "size":  320267
                   },
                   {
                       "path":  "config/paxi/datapacks/aetherium_divine_blessings.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/datapacks/aetherium_divine_blessings.zip",
-                      "sha256":  "508be85b201dc694b725303e1b1adb68704c8952eb174cf247a1559d20b143f6",
+                      "sha256":  "fb684d72b189980d2dfc8201a6a71ce1b670776600f3f5359d486cc9e6d28493",
                       "size":  3161375
                   },
                   {
                       "path":  "config/paxi/resourcepacks/aetherium_divine_blessings_rp.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/aetherium_divine_blessings_rp.zip",
-                      "sha256":  "d06e5e1aab3756cf11a7ce5c870f73f4a47c07ba2f711e5bb032fe505effdc07",
+                      "sha256":  "948113ee035aa287996136037b3bb3f6219264d35b447696282eb92447e542d1",
                       "size":  102604
                   },
                   {
@@ -30,7 +30,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "c2015315a464a64f2a27e8de0813c9afddd00e8510f7f84286912c9dedf90d86",
+                      "sha256":  "12fe99b421a13c5a9cfb9883d5cbbcb4b2e838816aca177da1e68237603a9b94",
                       "size":  932
                   },
                   {

@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
     "version":  "1.8.7",
-    "updatedAt":  "2026-12-02T22:38:35.2984878Z",
+    "updatedAt":  "2026-12-02T22:47:24.3521998Z",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
@@ -84,8 +84,8 @@
                   {
                       "path":  "config/sound_physics_remastered/soundphysics.properties",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/sound_physics_remastered/soundphysics.properties",
-                      "sha256":  "2afddda2878948d0f914b77020b093a8c6c7ec0d841ec89cc73d79f2429c05fa",
-                      "size":  5107
+                      "sha256":  "8c6c76b6fa5a7b808b99c9336e2e6ec330b7e9a476cedb50f44552139492162a",
+                      "size":  5008
                   },
                   {
                       "path":  "config/presencefootsteps/userconfig.json",
@@ -114,8 +114,8 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "c8af8e3fd6ab08235e5a42cff9c9118d13742a622ed7039f8b1f7210fec4ac49",
-                      "size":  932
+                      "sha256":  "94fe39ba8f04fded3d113b9f5ba1eddf946b86a81294568791b0e2c2937eceee",
+                      "size":  911
                   },
                   {
                       "path":  "config/modpack-update-checker/modpack-info.txt",

@@ -1,7 +1,7 @@
-﻿{
+{
     "modpack":  "Aetherium: Eclipse of Realms",
     "version":  "1.8.2",
-    "updatedAt":  "2026-12-02T14:54:39.0427966Z",
+    "updatedAt":  "2026-12-02T14:56:04.1165218Z",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
@@ -42,8 +42,8 @@
                   {
                       "path":  "mods/aetherium-updater-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-updater-1.0.0.jar",
-                      "sha256":  "99161f1f1702e67f2e0738b8230c2188934ec1a81a5060a31bf9fd664e810339",
-                      "size":  39025
+                      "sha256":  "9b379647dfd3b23d88afbfc260f5ed4c4eab7c7f0a82a6472661f89b38b79661",
+                      "size":  39081
                   },
                   {
                       "path":  "mods/nanfix-1.0.0.jar",

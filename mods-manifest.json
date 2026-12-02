@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.2",
-    "generatedAt":  "2026-12-02T14:47:57.2512287Z",
+    "version":  "1.8.3",
+    "generatedAt":  "2026-12-02T15:07:29.4401873+00:00",
     "files":  [
                   {
                       "path":  "mods/[fabric]ctov-3.4.14.jar",
@@ -41,8 +41,8 @@
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
-                      "sha256":  "bcdbd9c8d7a9a305c2680e409bb29346b2884204301c25d907c2fb0125408171",
-                      "size":  216363,
+                      "sha256":  "ed3d0f21d12e5b98309d6fa9fd6f3be06445e4c813cd8425f55098c785615621",
+                      "size":  310521,
                       "source":  "github",
                       "optional":  false
                   },

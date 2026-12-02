@@ -1,0 +1,10 @@
+## Aetherium: Eclipse of Realms v1.8.3
+
+### Rei do Gelo (Escudo com Teto Adaptativo + VFX AAA)
+- **Teto adaptativo contra ameacas aereas:** quando o alvo esta acima do jogador ou voando, o Cavaleiro de Neve agora ergue uma cupula/teto de gelo sobre a barricada para bloquear baforadas e projeteis vindos de cima.
+- **Porta dinamica de 2 colunas de ar:** o Golem mantem uma abertura de passagem caso proteja o jogador em 360 graus para sair e cacar os inimigos sem ficar preso.
+- **Feedback AAA no bloqueio:** pulso de gelo e anel de particulas ao erguer a muralha e ao interceptar dano/projeteis.
+
+### Espirito de Gelo (Poderes Antiaereos de Longo Alcance)
+- **Salva de Lancas Criogenicas:** dispara lancas de gelo sem gravidade contra alvos voadores ou distantes (ate 30 blocos).
+- **Prisao Celeste de Geada:** aprisiona e puxa ameacas aereas para baixo com impacto e feixe criogenico, com cooldown dedicado em PvP.

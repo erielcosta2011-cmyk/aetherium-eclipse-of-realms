@@ -1,0 +1,4 @@
+v1.8.8 - Correcao de Teclas (G/C/X/Alt) & Levitacao do Nascido nas Chamas
+- Corrigida a levitacao do Nascido nas Chamas (Blazeborn) no Grau 0 e Calor baixo para vencer a gravidade com folga ao segurar Espaco.
+- Teclas [G], [C], [X] e [Left Alt] das racas agora leem a tecla fisica vinculada e nao travam mais mesmo quando outro mod (como Grupos de Voice no G ou SoulsWeapons no C) usa a mesma tecla.
+- Limpos conflitos de atalhos no options.txt padrao.

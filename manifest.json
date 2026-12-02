@@ -1,13 +1,13 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.7",
-    "updatedAt":  "2026-12-02T22:47:24.3521998Z",
+    "version":  "1.8.8",
+    "updatedAt":  "2026-12-02T23:34:48.6064219+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/aetherium-allies-1.0.0.jar",
-                      "sha256":  "a7112ec5c94699b12766b4ec1a979a23289cf741ab09bf153278c0f551e7a0e0",
-                      "size":  320267
+                      "sha256":  "3eaa698f05625731358a95da3003962e0cefb5b6f78511f8533a27b8d04a16d0",
+                      "size":  320617
                   },
                   {
                       "path":  "mods/extrasounds-1.5.6+1.20.1-fabric.jar",
@@ -84,8 +84,8 @@
                   {
                       "path":  "config/sound_physics_remastered/soundphysics.properties",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/sound_physics_remastered/soundphysics.properties",
-                      "sha256":  "8c6c76b6fa5a7b808b99c9336e2e6ec330b7e9a476cedb50f44552139492162a",
-                      "size":  5008
+                      "sha256":  "2afddda2878948d0f914b77020b093a8c6c7ec0d841ec89cc73d79f2429c05fa",
+                      "size":  5107
                   },
                   {
                       "path":  "config/presencefootsteps/userconfig.json",
@@ -114,8 +114,8 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "94fe39ba8f04fded3d113b9f5ba1eddf946b86a81294568791b0e2c2937eceee",
-                      "size":  911
+                      "sha256":  "3cfdf8e010fb2c8830407f18b7c9943f54e24350bf25f9e864d85ad999512a7c",
+                      "size":  932
                   },
                   {
                       "path":  "config/modpack-update-checker/modpack-info.txt",

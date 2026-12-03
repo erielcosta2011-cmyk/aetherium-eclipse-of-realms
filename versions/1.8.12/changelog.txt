@@ -1,0 +1,3 @@
+v1.8.12 - Combo Atmosfera & Visual Vanilla+ (Chuva 3D, Nuvens 3D, Lanternas/Tochas 3D)
+- Mods visuais/atmosfericos 1.20.1 Fabric: Particle Rain 4.0.4, Better Clouds 1.3.37, ItemPhysic Lite 1.6.13, Explosive Enhancement 1.3.2, Blur+ 3.1.0, Fancy World Animations 1.3.10 e Model Gap Fix 1.15.
+- Resource packs Paxi: Better Lanterns v1.2, Torches Reimagined v1.10, Animated Items 1.4 e Clear Lava and Water 1.2 (zero mudanca em mobs, 100% coerente com o mundo).

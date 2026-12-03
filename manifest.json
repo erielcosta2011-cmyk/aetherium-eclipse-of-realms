@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.12",
-    "updatedAt":  "2026-12-03T01:01:24.9143296+00:00",
+    "version":  "1.8.13",
+    "updatedAt":  "2026-12-03T01:13:01.4214360+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
@@ -100,6 +100,90 @@
                       "size":  65491
                   },
                   {
+                      "path":  "mods/Fog-fabric-1.5.3-1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/Fog-fabric-1.5.3-1.20.1.jar",
+                      "sha256":  "47488c495d91da5b8161a29da3e76016c2048e73884ed2376f1d1a9d59aef352",
+                      "size":  822869
+                  },
+                  {
+                      "path":  "mods/mru-1.0.41+1.20.1-fabric.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/mru-1.0.41%2B1.20.1-fabric.jar",
+                      "sha256":  "6b066ab2284a2b8c2c1d5d42187593b341ece8092dfb36be94553be47a1120a1",
+                      "size":  156943
+                  },
+                  {
+                      "path":  "mods/waveycapes-fabric-1.11.3-mc1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/waveycapes-fabric-1.11.3-mc1.20.1.jar",
+                      "sha256":  "f80fab5b97cce17beb84fc4d3d5ee790e0b7cf7736751456fa026c66a19f0360",
+                      "size":  1780323
+                  },
+                  {
+                      "path":  "mods/highlight-fabric-1.20-2.0.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/highlight-fabric-1.20-2.0.1.jar",
+                      "sha256":  "27ddd427624eb616543a5b5f3091a76ef506de2bf85cfd40164f89f9416ebe5d",
+                      "size":  289344
+                  },
+                  {
+                      "path":  "mods/dynamiccrosshair-9.10+1.20.1-fabric.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/dynamiccrosshair-9.10%2B1.20.1-fabric.jar",
+                      "sha256":  "b94c7099c91602b700b15bf81bf5eb7c8acb37ae5e9c7601df0510986bd68f87",
+                      "size":  510805
+                  },
+                  {
+                      "path":  "mods/ImmersiveUI-FABRIC-0.3.0.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/ImmersiveUI-FABRIC-0.3.0.jar",
+                      "sha256":  "9079b5c5101c3c835c88d78cefe8fbb92ca1af1db2eee3051ef3c5fb5182f880",
+                      "size":  215188
+                  },
+                  {
+                      "path":  "mods/OctoLib-FABRIC-0.5.0.2+1.20.1.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/OctoLib-FABRIC-0.5.0.2%2B1.20.1.jar",
+                      "sha256":  "36b32a0ac0e650c9048219d4c8980c9300a088ee8deca0471d346af73c761cbc",
+                      "size":  425372
+                  },
+                  {
+                      "path":  "mods/tia-1.20-1.1-fabric.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/tia-1.20-1.1-fabric.jar",
+                      "sha256":  "ebf631eb18c66dd796f85627d61aa4d9da5efd180a29d49258422ae88d0eb918",
+                      "size":  18492
+                  },
+                  {
+                      "path":  "mods/betterhurtcam-1.5.5.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/betterhurtcam-1.5.5.jar",
+                      "sha256":  "13a5a57eb7969041bd1cea03a38ce155657ed5bd289d4149881fd1699127e3d1",
+                      "size":  118726
+                  },
+                  {
+                      "path":  "mods/ukulib-0.7.0+1.20.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/ukulib-0.7.0%2B1.20.jar",
+                      "sha256":  "48ac4fc27c748089980d3bd4521054247fe58c4dbc717d67b35d3cbaa29bb1e0",
+                      "size":  239638
+                  },
+                  {
+                      "path":  "mods/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/LegendaryTooltips-1.20.1-fabric-1.4.5.jar",
+                      "sha256":  "0d857fed5dd9e815c72ad425dab04ff049734bf7b3bf32853bd46f5f70e3fad8",
+                      "size":  63969
+                  },
+                  {
+                      "path":  "mods/ItemBorders-1.20.1-fabric-1.2.2.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/ItemBorders-1.20.1-fabric-1.2.2.jar",
+                      "sha256":  "603d1c36270598c9db069bdf76965bccebd487fc534bbef0055e65378f022bb9",
+                      "size":  22091
+                  },
+                  {
+                      "path":  "mods/Iceberg-1.20.1-fabric-1.1.25.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/Iceberg-1.20.1-fabric-1.1.25.jar",
+                      "sha256":  "f142f15b72e36225b9828e5f44e8453e54a26a57048b12fe49ab8fb6476793f8",
+                      "size":  119018
+                  },
+                  {
+                      "path":  "mods/Prism-1.20.1-fabric-1.0.5.jar",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/mods/Prism-1.20.1-fabric-1.0.5.jar",
+                      "sha256":  "dbe3ec8d19c75a1b04ebfdc93dc37f084d1b283568673ce3e4cc2ab9cff7c348",
+                      "size":  57257
+                  },
+                  {
                       "path":  "config/fabricskyboxes-config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/fabricskyboxes-config.json",
                       "sha256":  "5e4f3fc06a0ceb78d6c9477ef5879ef1aa0e1bb5629ba831125a32f83821cbd0",
@@ -110,6 +194,12 @@
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/datapacks/aetherium_divine_blessings.zip",
                       "sha256":  "fb684d72b189980d2dfc8201a6a71ce1b670776600f3f5359d486cc9e6d28493",
                       "size":  3161375
+                  },
+                  {
+                      "path":  "config/paxi/resourcepack_load_order.json",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepack_load_order.json",
+                      "sha256":  "dea001aa1684163b5e768f48b484ed8f59be2c9f8b5c973d2f59f112b5063d8f",
+                      "size":  1397
                   },
                   {
                       "path":  "config/paxi/resourcepacks/aetherium_divine_blessings_rp.zip",
@@ -152,6 +242,78 @@
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/CLaW_v.1.2_1.17-_1.20.4.zip",
                       "sha256":  "f5b2eaa34a483b32b4ed8b8a087b7d0c57672c98e1307102fdda20efd0842fcd",
                       "size":  6793
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Clean_Connected_Glass.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Clean_Connected_Glass.zip",
+                      "sha256":  "240b53ef8c6bd5179cd8871776ce30ac8e36e4febd16df445bb228ef004dfcc1",
+                      "size":  343093
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/CTM-Overhaul-V_5.0.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/CTM-Overhaul-V_5.0.zip",
+                      "sha256":  "7997c352411bcdd04a9d89317ecc115832ef85f93d38530d24d79f22eba1d76a",
+                      "size":  477167
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Connected-Paths_1.20.1_v3.1.1.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Connected-Paths_1.20.1_v3.1.1.zip",
+                      "sha256":  "372b9398644de8c47a1d9bb884e3db89aa905555707328ec178de4d1cc666d68",
+                      "size":  577746
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/cubic-sun-moon-v1.8.5.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/cubic-sun-moon-v1.8.5.zip",
+                      "sha256":  "c3712a3ba511d35201d44bafce16c9d36e7185d6743aab02207bda0d5d109ede",
+                      "size":  16194897
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/RAYs_3D_Rails_v1.2.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/RAYs_3D_Rails_v1.2.zip",
+                      "sha256":  "052d63bd8ec6a258a1cafb60a3c170028286816b921eddbd8c56e32d94ffe272",
+                      "size":  301468
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/RAYs_3D_Ladders_v1.2.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/RAYs_3D_Ladders_v1.2.zip",
+                      "sha256":  "4443be04a8ae70ab90ef9fcd730dd23ef9126e6775cc063d3035bc2c46624902",
+                      "size":  200430
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Better_3D_Beds_v1.0.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Better_3D_Beds_v1.0.zip",
+                      "sha256":  "083f51c43811a30602f0a2828f8de0104e820881bdbeed9b41e20dd14bfea27f",
+                      "size":  118103
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Allure_3D_Plants_v1.2.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Allure_3D_Plants_v1.2.zip",
+                      "sha256":  "83e73d0918cefefa1cf866f76770266f9b13e57cc00de9c96bc916a89508456a",
+                      "size":  354394
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/xalis_potions_v1.2.0.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/xalis_potions_v1.2.0.zip",
+                      "sha256":  "f6b1a0344623c67f434f315891ec7f9b9d60b457bf8e6ea6aaec5f92e3a4b208",
+                      "size":  346008
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Findreks_3D_Buckets_and_Fish_1.20.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Findreks_3D_Buckets_and_Fish_1.20.zip",
+                      "sha256":  "8f47175fb747adbd4359c6927f298cc71556abdc81ce0833a796eb8f22330710",
+                      "size":  93081
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Glowing-OF_v0.5.0-mc1.20.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Glowing-OF_v0.5.0-mc1.20.zip",
+                      "sha256":  "8c595632b3a79c0ce37659e9b2f82ae4a4919290aac2d92e8f14097d0918bc61",
+                      "size":  977979
+                  },
+                  {
+                      "path":  "config/paxi/resourcepacks/Cap4ik_3D_Food_v1.20.1.zip",
+                      "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/Cap4ik_3D_Food_v1.20.1.zip",
+                      "sha256":  "19cc543e5099835af18b388aa291916b5fdd298fed2d6975178df791a0288db8",
+                      "size":  307135
                   },
                   {
                       "path":  "config/paxi/resourcepacks/Enhanced Audio r7.zip",
@@ -204,7 +366,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "cb14d76c65b40a85f1b99d446c3cacd216cdcd67b00236a152801fc7f1fc7c4f",
+                      "sha256":  "7495ef81f5c95806ad0575509d6fe5cda9508896ad3a53ecc46c77692b44ec81",
                       "size":  933
                   },
                   {

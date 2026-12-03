@@ -1,0 +1,2 @@
+v1.8.9 - Suporte a Ceus Customizados (FabricSkyBoxes + FSB Interop) & Otimizacoes FPS
+- Adicionados fabricskyboxes-0.7.3+mc1.20.1.jar e fsb-interop-1.3.6+mc1.20.1-build.50.jar para ativar ceus customizados (optifine/sky) de resource packs no Fabric.

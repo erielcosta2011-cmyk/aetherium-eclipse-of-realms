@@ -1,0 +1,2 @@
+v1.8.11 - Iluminacao Vanilla Dark Realista & Fogo/Tocha Quente
+- Atualizado aetherium_warm_lightmap_rp.zip com sombras profundas e escuridao realista em cavernas/noite (lv=0 escuro real) combinada com luz de fogo/tocha/lava/dinamica em ambar-laranja intenso.

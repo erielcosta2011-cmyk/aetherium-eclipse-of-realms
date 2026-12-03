@@ -1,7 +1,7 @@
 {
     "modpack":  "Aetherium: Eclipse of Realms",
-    "version":  "1.8.10",
-    "updatedAt":  "2026-12-03T00:23:43.3652782+00:00",
+    "version":  "1.8.11",
+    "updatedAt":  "2026-12-03T00:44:24.0127956+00:00",
     "files":  [
                   {
                       "path":  "mods/aetherium-allies-1.0.0.jar",
@@ -78,8 +78,8 @@
                   {
                       "path":  "config/paxi/resourcepacks/aetherium_warm_lightmap_rp.zip",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/paxi/resourcepacks/aetherium_warm_lightmap_rp.zip",
-                      "sha256":  "2c0f57153ac8cad495ef634f5ea5fbf54b8c5dc6e658a6f90fa5ac7d637827db",
-                      "size":  2359
+                      "sha256":  "485df385d8269a172e0d31f17cb2ad78e01ca8bce6791e53d5b7d5c603e2b07d",
+                      "size":  2073
                   },
                   {
                       "path":  "config/paxi/resourcepacks/Better-Leaves-9.6.zip",
@@ -138,7 +138,7 @@
                   {
                       "path":  "config/modpack-update-checker/config.json",
                       "url":  "https://raw.githubusercontent.com/erielcosta2011-cmyk/aetherium-eclipse-of-realms/main/overlay/config/modpack-update-checker/config.json",
-                      "sha256":  "6819a52d284afa4911f87b174708756cdd8faf5d3714ec664cc3276d38c0e266",
+                      "sha256":  "c3b65ab8f12439f456c0dd850cabfca22c1095c5e0d97d6da4802f5418392f36",
                       "size":  933
                   },
                   {
